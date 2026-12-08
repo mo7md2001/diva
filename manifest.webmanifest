@@ -1,0 +1,17 @@
+{
+  "name": "ديفا | Diva",
+  "short_name": "ديفا",
+  "description": "عناية فاخرة بالبشرة والشعر والجسم بتركيبات مركّزة ومكوّنات مختارة بعناية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF9FB",
+  "theme_color": "#F660AB",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
